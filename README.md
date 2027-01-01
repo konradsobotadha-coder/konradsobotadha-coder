@@ -32,26 +32,15 @@ Analog-inspired channel strip with a preamp, four-band equalizer, optical dynami
 
 <strong>0.9.0 Beta 1 · Guitar synthesizer</strong><br>
 Six synthesis models, effects and shared presets for the BlackBox hardware and desktop plugin.<br><br>
-<strong>Available download</strong><br>
-<a href="https://github.com/konradsobotadha-coder/dream-synth-os/releases/download/v0.4.4-alpha-au/Dream-Synth-0.4.4-macOS-arm64-AU-UNVALIDATED.zip">macOS Apple Silicon · AU Alpha 0.4.4 ZIP</a><br>
-<sub>The available Alpha package is unvalidated. Newer Beta 1 builds are documented but not yet publicly packaged in Releases.</sub><br><br>
+<strong>Downloads · 0.9.0 Beta 1</strong><br>
+<a href="https://github.com/konradsobotadha-coder/dream-synth-os/actions/runs/52980020104/artifacts/18335822529">Windows x64 · VST3 ZIP (GitHub Actions)</a><br>
+<a href="https://app.circleci.com/pipelines/github/konradsobotadha-coder/dream-synth-os/46/workflows/e9190e6b-f1db-4d5e-b30c-82e391289c47/jobs/22/artifacts">macOS Apple Silicon · AUv2 (CircleCI artifacts)</a><br>
+<sub>Windows pluginval 5 passed; the documented validated macOS AU build passed auval. CI artifacts may require sign-in and expire. For controlled beta testing.</sub><br><br>
+<a href="https://github.com/konradsobotadha-coder/dream-synth-os/releases/download/v0.4.4-alpha-au/Dream-Synth-0.4.4-macOS-arm64-AU-UNVALIDATED.zip">Older macOS AU Alpha 0.4.4 ZIP (unvalidated)</a><br><br>
 <a href="https://github.com/konradsobotadha-coder/dream-synth-os"><strong>Repository</strong></a> · <a href="https://github.com/konradsobotadha-coder/dream-synth-os/releases">Releases</a> · <a href="https://github.com/konradsobotadha-coder/dream-synth-os/issues">Issues</a>
 </td>
 </tr>
-<tr>
-<td valign="middle">
-<a href="https://github.com/konradsobotadha-coder/424-preamp"><img width="100%" src="./assets/424-preamp-cover.svg" alt="424 Preamp project artwork, not a plugin screenshot"></a>
-</td>
-<td valign="top">
 
-<h3>424 Preamp</h3>
-
-<strong>New project · Audio effect</strong><br>
-An analog-inspired preamp audio plugin project.<br><br>
-<strong>Download:</strong> No public release yet.<br><br>
-<a href="https://github.com/konradsobotadha-coder/424-preamp"><strong>Repository</strong></a> · <a href="https://github.com/konradsobotadha-coder/424-preamp/releases">Releases</a> · <a href="https://github.com/konradsobotadha-coder/424-preamp/issues">Issues</a>
-</td>
-</tr>
 <tr>
 <td valign="middle">
 <a href="https://github.com/konradsobotadha-coder/RockmanPreamp"><img width="100%" src="./assets/rockman-preamp-cover.svg" alt="Rockman Preamp project artwork, not a plugin screenshot"></a>
@@ -61,7 +50,7 @@ An analog-inspired preamp audio plugin project.<br><br>
 <h3>Rockman Preamp</h3>
 
 <strong>0.1.0 · Experimental VST3 project</strong><br>
-Original JUCE-based experimental preamp with two asymmetric gain stages, active EQ, master volume and fixed 4× oversampling.<br><br>
+Original 424-inspired JUCE-based experimental preamp with two asymmetric gain stages, active EQ, master volume and fixed 4× oversampling.<br><br>
 <strong>Download:</strong> No public release yet.<br>
 <sub>Windows build and host testing remain pending, per the project README.</sub><br><br>
 <a href="https://github.com/konradsobotadha-coder/RockmanPreamp"><strong>Repository</strong></a> · <a href="https://github.com/konradsobotadha-coder/RockmanPreamp/releases">Releases</a> · <a href="https://github.com/konradsobotadha-coder/RockmanPreamp/issues">Issues</a>
